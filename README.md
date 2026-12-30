@@ -1,5 +1,10 @@
 # McCabe–Thiele Binary Distillation Exercises
 
+**SEPARATION PROCESSES · DISTILLATION**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 MATLAB scripts for constructing equilibrium and operating lines and stepping off theoretical stages for binary distillation examples.
 
 ## Method
