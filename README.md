@@ -1,28 +1,21 @@
-# Maccabe-Thiele-Unit-Operations
-The McCabe-Thiele method is a graphical tool to design distillation columns for binary mixtures, determining the number of ideal stages using equilibrium and operating lines. It assumes ideal conditions and cannot model non-ideal behavior or multicomponent systems, limiting its real-world applicability
+# McCabe–Thiele Binary Distillation Exercises
 
-In this project I have coded three systems but also I uploaded a generic code that you can determine constants and data to obtain your own diagram and stages.
+MATLAB scripts for constructing equilibrium and operating lines and stepping off theoretical stages for binary distillation examples.
 
-**About inputs of code please becareful that:**
-   - XD=Distillate product composition of system which we want to reach
-   - XB=Bottom product composition of system which plays role of waste in our sytem
-   - q=The ratio of added material via Feed to liquid phase and Feed
-   - ZF=Composition of Feed 
-   - F=Flow rate of Feed 
-   - R= It is reflux ratio(amount of vapour in which returns to column)
-   - Rmin=It is minimum number of reflux that can occure in each system
-   - For calculating minimum reflux ratio at first you shoud find tie_line in which crosses F on diagram.Then connect it to vertical line crossing XD.Now you can get this number.This is important in such sysems because this is the base number of reflux ratio for each system.
+## Method
 
+The McCabe–Thiele method uses a vapor–liquid equilibrium curve together with operating lines to visualize a binary separation. Given feed and product compositions, a feed condition, and a reflux setting, the graphical construction alternates between equilibrium and operating lines to estimate ideal stages.
 
-**As an example I did a sample of Mccabe and you can see following:**
+The scripts prompt for distillate, bottoms, and feed compositions (`XD`, `XB`, `ZF`), feed flow `F`, feed condition `q`, and the ratio `R/Rmin`. The fitted equilibrium data and the code's operating-line construction determine the output. The meaning and feasibility of these inputs must be checked for each case.
 
-   ![Results](images1/Res3.PNG)
+![Example McCabe–Thiele construction](images1/Res3.PNG)
 
+![Additional construction](images1/Res6.PNG)
 
-   ![Results](images1/Res6.PNG)
+## Files and usage
 
-   ![Results](images1/Res5.PNG)
+`Methanol.m`, `Ethyle.m`, and `Xylene.m` contain example calculations. Open a script in MATLAB and enter the requested values. The scripts use symbolic operations and numerical root-finding functions; the corresponding MATLAB toolboxes may be required.
 
-Feed stage is stage that our operating line shifts from rectifying section to stripping section.
+## Interpretation
 
-As I did you can solve your own problem and reach to your own system by Mccabe method.
+These are illustrative equilibrium-stage calculations. The code uses fitted curves and simplifying assumptions; assess phase-equilibrium data, feed-line intersection, operating-line construction, reflux feasibility, and stage counts before using results. It has not been independently validated for arbitrary mixtures or operating conditions in this update.
