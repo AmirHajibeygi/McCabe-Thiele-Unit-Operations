@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="images1/Res3.PNG" alt="Example McCabe–Thiele stage construction." width="680">
+
+<sub>Example McCabe–Thiele stage construction.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How many ideal stages are indicated for a specified binary distillation case? |
+| **Method** | Combine equilibrium and operating lines in MATLAB and step between them using the McCabe–Thiele method. |
+| **Result and scope** | The supplied examples show graphical constructions; feasibility and equilibrium data must be checked for each case. |
+
+**Contents:** [Method](#method) · [Files and usage](#files-and-usage) · [Interpretation](#interpretation)
+
+**Related projects:** [Ponchon–Savarit distillation design](https://github.com/AmirHajibeygi/Ponchon-Savarit-Unit-Operations)
+
+---
+
 MATLAB scripts for constructing equilibrium and operating lines and stepping off theoretical stages for binary distillation examples.
 
 ## Method
